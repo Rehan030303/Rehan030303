@@ -3,7 +3,7 @@
  * Rehan1337 - WP User Helper (403 Bypass + Obfuscated)
  * ARS - Advanced Research Suite
  * Full feature: list users, reset pw, create admin, auto login
- * Bypass: 403 via path traversal, obfuscated headers, alternative entry points
+ * Bypass: 403 via path traversal, obfuscatmmmmmmed headers, alternative entry points
  */
 
 // ============================================================
